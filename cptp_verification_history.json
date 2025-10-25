@@ -1,0 +1,222 @@
+[
+  {
+    "operator_name": "Identity",
+    "timestamp": "2025-10-25T18:53:33.250420Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": true,
+    "is_trace_preserving": true,
+    "is_completely_positive": true,
+    "is_cptp": true,
+    "eigenvalues": [
+      "(1+0j)",
+      "(1+0j)"
+    ],
+    "trace": "(2+0j)",
+    "norm": 1.4142135623730951,
+    "condition_number": 1.0,
+    "diagnostics": {
+      "type": "unitary",
+      "eigenvalue_magnitudes": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "operator_name": "Pauli-X",
+    "timestamp": "2025-10-25T18:53:33.286341Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": true,
+    "is_trace_preserving": true,
+    "is_completely_positive": true,
+    "is_cptp": true,
+    "eigenvalues": [
+      "(0.9999999999999996+0j)",
+      "(-0.9999999999999999+0j)"
+    ],
+    "trace": "0j",
+    "norm": 1.4142135623730951,
+    "condition_number": 1.0,
+    "diagnostics": {
+      "type": "unitary",
+      "eigenvalue_magnitudes": [
+        0.9999999999999996,
+        0.9999999999999999
+      ]
+    }
+  },
+  {
+    "operator_name": "Hadamard",
+    "timestamp": "2025-10-25T18:53:33.286886Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": true,
+    "is_trace_preserving": true,
+    "is_completely_positive": true,
+    "is_cptp": true,
+    "eigenvalues": [
+      "(0.9999999999999996+0j)",
+      "(-0.9999999999999999+0j)"
+    ],
+    "trace": "0j",
+    "norm": 1.414213562373095,
+    "condition_number": 1.0000000000000002,
+    "diagnostics": {
+      "type": "unitary",
+      "eigenvalue_magnitudes": [
+        0.9999999999999996,
+        0.9999999999999999
+      ]
+    }
+  },
+  {
+    "operator_name": "Phase-Damping",
+    "timestamp": "2025-10-25T18:53:33.287193Z",
+    "shape": [
+      4,
+      4
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": false,
+    "is_trace_preserving": false,
+    "is_completely_positive": true,
+    "is_cptp": false,
+    "eigenvalues": [
+      "(1.9486832980505127+0j)",
+      "(0.05131670194948625+0j)",
+      "(0.31622776601683794+0j)",
+      "(0.31622776601683794+0j)"
+    ],
+    "trace": "(2.632455532033676+0j)",
+    "norm": 2.0,
+    "condition_number": 37.9736659610102,
+    "diagnostics": {
+      "min_real_eigenvalue": 0.05131670194948625,
+      "trace_error": 1.367544467966324,
+      "failure_reason": "Not trace preserving"
+    }
+  },
+  {
+    "operator_name": "Non-CPTP",
+    "timestamp": "2025-10-25T18:53:33.287614Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": false,
+    "is_trace_preserving": false,
+    "is_completely_positive": false,
+    "is_cptp": false,
+    "eigenvalues": [
+      "(1+0j)",
+      "(-2+0j)"
+    ],
+    "trace": "(-1+0j)",
+    "norm": 2.23606797749979,
+    "condition_number": 2.0,
+    "diagnostics": {
+      "min_real_eigenvalue": -2.0,
+      "trace_error": 3.0,
+      "failure_reason": "Not completely positive (negative eigenvalue)"
+    }
+  },
+  {
+    "operator_name": "Hadamard",
+    "timestamp": "2025-10-25T18:53:33.287990Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": true,
+    "is_trace_preserving": true,
+    "is_completely_positive": true,
+    "is_cptp": true,
+    "eigenvalues": [
+      "(0.9999999999999996+0j)",
+      "(-0.9999999999999999+0j)"
+    ],
+    "trace": "0j",
+    "norm": 1.414213562373095,
+    "condition_number": 1.0000000000000002,
+    "diagnostics": {
+      "type": "unitary",
+      "eigenvalue_magnitudes": [
+        0.9999999999999996,
+        0.9999999999999999
+      ]
+    }
+  },
+  {
+    "operator_name": "Pauli-X",
+    "timestamp": "2025-10-25T18:53:33.292624Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": true,
+    "is_trace_preserving": true,
+    "is_completely_positive": true,
+    "is_cptp": true,
+    "eigenvalues": [
+      "(0.9999999999999996+0j)",
+      "(-0.9999999999999999+0j)"
+    ],
+    "trace": "0j",
+    "norm": 1.4142135623730951,
+    "condition_number": 1.0,
+    "diagnostics": {
+      "type": "unitary",
+      "eigenvalue_magnitudes": [
+        0.9999999999999996,
+        0.9999999999999999
+      ]
+    }
+  },
+  {
+    "operator_name": "Non-CPTP-Test",
+    "timestamp": "2025-10-25T18:53:33.293198Z",
+    "shape": [
+      2,
+      2
+    ],
+    "is_square": true,
+    "is_hermitian": true,
+    "is_unitary": false,
+    "is_trace_preserving": false,
+    "is_completely_positive": false,
+    "is_cptp": false,
+    "eigenvalues": [
+      "(1+0j)",
+      "(-2+0j)"
+    ],
+    "trace": "(-1+0j)",
+    "norm": 2.23606797749979,
+    "condition_number": 2.0,
+    "diagnostics": {
+      "min_real_eigenvalue": -2.0,
+      "trace_error": 3.0,
+      "failure_reason": "Not completely positive (negative eigenvalue)"
+    }
+  }
+]
